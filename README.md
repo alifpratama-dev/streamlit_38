@@ -1,1 +1,3 @@
-# streamlit_38
+# first project streamlit
+
+Project Latihan Coba Coba.
